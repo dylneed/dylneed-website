@@ -24,6 +24,36 @@ const chamber = {
   title: "Chamber Music",
   url: "chamber",
   works: [
+    // {
+    //   title:"",
+    //   year:2027,
+    //   ensemble: "Sinfonietta",
+    //   selected:true,
+    //   performances:[{
+    //     ensemble: "Alea III",
+    //     year: 2027,
+    //     mp3: null,
+    //     bandcampUrl: "",
+    //   }]
+    // },
+    // {
+    //   title:"",
+    //   year:2027,
+    //   ensemble: "5 sustaining instruments",
+    //   selected:true,
+    //   performances:[{
+    //     ensemble: "Sound Icon",
+    //     year: 2027,
+    //     mp3: null,
+    //     bandcampUrl: "",
+    //   }]
+    // },
+    {
+      title:"Deglaciation",
+      year: 2026,
+      ensemble: "String Trio",
+      selected:false,
+    },
     {
       title: "Les Ponts",
       year: 2026,
