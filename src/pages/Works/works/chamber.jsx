@@ -18,6 +18,7 @@ import somethingWasSmallPdf from "../../../assets/works/something-was-small.pdf"
 import somethingWasSmallHingeMp3 from "../../../assets/works/something-was-small-hinge.mp3"
 import lesPontsPdf from "../../../assets/works/les-ponts.pdf"
 import lesPontsTelemaqueMp3 from "../../../assets/works/les-ponts-telemaque.mp3"
+import deglaciationPdf from "../../../assets/works/deglaciation.pdf"
 
 
 const chamber = {
@@ -53,6 +54,8 @@ const chamber = {
       year: 2026,
       ensemble: "String Trio",
       selected:false,
+      pdf: deglaciationPdf,
+      performances: []
     },
     {
       title: "Les Ponts",
