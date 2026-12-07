@@ -1,7 +1,7 @@
 {
   "files": {
     "main.css": "/static/css/main.201ca926.css",
-    "main.js": "/static/js/main.8bebadd7.js",
+    "main.js": "/static/js/main.7fa821d0.js",
     "static/media/the-whalefall.mp3": "/static/media/the-whalefall.f7ac157e0cfa7f316a59.mp3",
     "static/media/diana-its-michelle.mp3": "/static/media/diana-its-michelle.101ba647b84b56db1004.mp3",
     "static/media/fifth-plane-back.mp3": "/static/media/fifth-plane-back.3d7d955770f8efa696fb.mp3",
@@ -37,6 +37,7 @@
     "static/media/something-was-small.pdf": "/static/media/something-was-small.aa0857c9649d5c67284e.pdf",
     "static/media/background.jpg": "/static/media/background.f3721e94603f06a54faf.jpg",
     "static/media/down-two-flights.pdf": "/static/media/down-two-flights.41aac0a25d391370a24c.pdf",
+    "static/media/deglaciation.pdf": "/static/media/deglaciation.c41f7ab148eade2fc0d0.pdf",
     "static/media/les-ponts.pdf": "/static/media/les-ponts.4a87c28917d4c860e681.pdf",
     "static/media/the-bells.pdf": "/static/media/the-bells.af5ffa038dd8d0d5a95b.pdf",
     "static/media/faulting.pdf": "/static/media/faulting.d687ab1cce72d7ce5271.pdf",
@@ -60,10 +61,10 @@
     "static/media/FRIZ QUADRATA STD REGULAR.OTF": "/static/media/FRIZ QUADRATA STD REGULAR.aff9163cc1d1a0cf84c8.OTF",
     "index.html": "/index.html",
     "main.201ca926.css.map": "/static/css/main.201ca926.css.map",
-    "main.8bebadd7.js.map": "/static/js/main.8bebadd7.js.map"
+    "main.7fa821d0.js.map": "/static/js/main.7fa821d0.js.map"
   },
   "entrypoints": [
     "static/css/main.201ca926.css",
-    "static/js/main.8bebadd7.js"
+    "static/js/main.7fa821d0.js"
   ]
 }
