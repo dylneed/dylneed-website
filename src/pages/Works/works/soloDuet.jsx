@@ -20,22 +20,24 @@ const soloDuet = {
     //       ensemble: "solo Piano",
     //       performances :[{
     //         ensemble: "Dylan Needleman",
-    //         year: 2025,
+    //         year: 2026,
     //         url: ""
     //       }]
     //     },
-    // {
-    //   title:"",
-    //   year:2026,
-    //   ensemble: "Viola and Live Electronics",
-    //   selected:false,
-    //   performances:[{
-    //     ensemble: "Dylan Needleman",
-    //     year: 2027,
-    //     mp3: null,
-    //     bandcampUrl: "",
-    //   }]
-    // },
+    {
+      title:"Noise Étude",
+      year:2026,
+      ensemble: "Viola and Live Electronics",
+      selected:false,
+      performances:[
+      //   {
+      //   ensemble: "Dylan Needleman",
+      //   year: 2026,
+      //   mp3: null,
+      //   bandcampUrl: "",
+      // }
+    ]
+    },
     {
       title: "The Sinking Call",
       year: 2025,
