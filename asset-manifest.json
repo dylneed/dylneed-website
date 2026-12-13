@@ -1,7 +1,7 @@
 {
   "files": {
     "main.css": "/static/css/main.201ca926.css",
-    "main.js": "/static/js/main.ecca91d9.js",
+    "main.js": "/static/js/main.7d63aa0d.js",
     "static/media/the-whalefall.mp3": "/static/media/the-whalefall.f7ac157e0cfa7f316a59.mp3",
     "static/media/diana-its-michelle.mp3": "/static/media/diana-its-michelle.101ba647b84b56db1004.mp3",
     "static/media/fifth-plane-back.mp3": "/static/media/fifth-plane-back.3d7d955770f8efa696fb.mp3",
@@ -28,6 +28,7 @@
     "static/media/the-chambers-of-the-sea-self.mp3": "/static/media/the-chambers-of-the-sea-self.d67d4036ecb449fc0bae.mp3",
     "static/media/well-being-for-all-midi.mp3": "/static/media/well-being-for-all-midi.8fe90703ef51cf5f9089.mp3",
     "static/media/les-ponts-telemaque.mp3": "/static/media/les-ponts-telemaque.86fb2546c1f59b0edf3f.mp3",
+    "static/media/noise-etude-self.mp3": "/static/media/noise-etude-self.cf5e799332fed95a6739.mp3",
     "static/media/header.png": "/static/media/header.7968e0b425a60e401b5a.png",
     "static/media/the-sinking-call-midi.mp3": "/static/media/the-sinking-call-midi.22f9354fe571f2936191.mp3",
     "static/media/thin-the-veil-2020.mp3": "/static/media/thin-the-veil-2020.70e0cb858e4800c73af1.mp3",
@@ -52,6 +53,7 @@
     "static/media/PlantinMTProRg.ttf": "/static/media/PlantinMTProRg.34b9b0266dda3234a8f9.ttf",
     "static/media/thin-the-veil.pdf": "/static/media/thin-the-veil.1e8f4e2554ea8db515f7.pdf",
     "static/media/the-sinking-call.pdf": "/static/media/the-sinking-call.65a8ca9f62e8918a1fc6.pdf",
+    "static/media/noise-etude.pdf": "/static/media/noise-etude.3d10eeea0892b037f099.pdf",
     "static/media/PlantinMTProRgIt.ttf": "/static/media/PlantinMTProRgIt.921224181e3fc768ede2.ttf",
     "static/media/PlantinMTProBold.ttf": "/static/media/PlantinMTProBold.7d0c05603f2b9f184ecd.ttf",
     "static/media/PlantinMTProSmBd.ttf": "/static/media/PlantinMTProSmBd.44754be37ee043b42b3a.ttf",
@@ -61,10 +63,10 @@
     "static/media/FRIZ QUADRATA STD REGULAR.OTF": "/static/media/FRIZ QUADRATA STD REGULAR.aff9163cc1d1a0cf84c8.OTF",
     "index.html": "/index.html",
     "main.201ca926.css.map": "/static/css/main.201ca926.css.map",
-    "main.ecca91d9.js.map": "/static/js/main.ecca91d9.js.map"
+    "main.7d63aa0d.js.map": "/static/js/main.7d63aa0d.js.map"
   },
   "entrypoints": [
     "static/css/main.201ca926.css",
-    "static/js/main.ecca91d9.js"
+    "static/js/main.7d63aa0d.js"
   ]
 }
