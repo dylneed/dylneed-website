@@ -8,34 +8,52 @@ import houseFirePdf from "../../../assets/works/theres-no-good-outcome-from-a-ho
 import houseFireMp3 from "../../../assets/works/theres-no-good-outcome-from-a-house-fire-midi.mp3"
 import downhillMp3 from "../../../assets/works/downhill-midi.mp3"
 import downhillPdf from "../../../assets/works/downhill.pdf"
+import noiseEtudePdf from "../../../assets/works/noise-etude.pdf"
+import noiseEtudeSelfMp3 from "../../../assets/works/noise-etude-self.mp3"
 
 
 const soloDuet = {
   title: "Solos and Duets",
   url: "solo-duet",
   works: [
-    //     {
-    //       title: "A House Without Kindness",
-    //       year: 2025,
-    //       ensemble: "solo Piano",
-    //       performances :[{
-    //         ensemble: "Dylan Needleman",
-    //         year: 2026,
-    //         url: ""
-    //       }]
-    //     },
+    // {
+    //   title: "A House Without Kindness",
+    //   year: 2027,
+    //   ensemble: "solo Piano",
+    //   performances :[{
+    //     ensemble: "Dylan Needleman",
+    //     year: 2027,
+    //     bandcampUrl: ""
+    //   }]
+    // },
+    // {
+    //   title: "All Art Is Useless",
+    //   year: 2027,
+    //   ensemble: "solo Piano",
+    //   text: {
+    //     work: "The Picture of Dorian Grey",
+    //     workPrefix: "from the preface to",
+    //     author: "Oscar Wilde",
+    //   },
+    //   performances :[{
+    //     ensemble: "Dylan Needleman",
+    //     year: 2027,
+    //     bandcampUrl: ""
+    //   }]
+    // },
     {
       title:"Noise Étude",
       year:2026,
       ensemble: "Viola and Live Electronics",
       selected:false,
+      pdf: noiseEtudePdf,
       performances:[
-      //   {
-      //   ensemble: "Dylan Needleman",
-      //   year: 2026,
-      //   mp3: null,
-      //   bandcampUrl: "",
-      // }
+        {
+        ensemble: "Dylan Needleman",
+        year: 2026,
+        mp3: noiseEtudeSelfMp3,
+        // bandcampUrl: "",
+      }
     ]
     },
     {

@@ -40,7 +40,7 @@ const chamber = {
     // {
     //   title:"",
     //   year:2027,
-    //   ensemble: "5 sustaining instruments ",
+    //   ensemble: "6 sustaining instrumental voices",
     //   selected:true,
     //   performances:[{
     //     ensemble: "Sound Icon",
